@@ -1,0 +1,133 @@
+/* ===== COLOURS: change them here and the whole site updates ===== */
+:root {
+  --aquamarine: #0f3f49;  /* text */
+  --concrete: #ece6df;    /* background */
+  --burgundy: #7f0508;    /* buttons and keywords */
+}
+
+/* ===== BASICS ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background: var(--concrete);
+  color: var(--aquamarine);
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-weight: 700;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--burgundy);
+  outline-offset: 3px;
+}
+
+/* ===== BUTTONS (header and footer) ===== */
+.button {
+  display: inline-block;
+  padding: 8px 18px;
+  background: var(--burgundy);
+  border: 2px solid var(--burgundy);
+  color: var(--concrete);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--aquamarine);
+  border-color: var(--aquamarine);
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 32px 40px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+}
+
+/* ===== ARTICLES (middle section) ===== */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+}
+
+.article {
+  display: block;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--aquamarine);
+  color: inherit;
+  text-decoration: none;
+}
+
+.article h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+.article:hover h2 {
+  color: var(--burgundy);
+  text-decoration: underline;
+}
+
+.date,
+.keywords {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+}
+
+.keywords {
+  color: var(--burgundy);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 32px 24px 40px;
+}
+
+/* ===== SMALL SCREENS ===== */
+@media (max-width: 600px) {
+  header {
+    padding: 24px 20px;
+  }
+
+  main {
+    padding: 16px 20px 48px;
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections | Rational Reflections</title>
+
+  <!-- Montserrat font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Styles for this page only. style.css is not changed. You can move them into it if you prefer. -->
+  <style>
+    .site-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .chain h2 {
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+
+    .chain .intro {
+      margin: 12px 0 48px;
+    }
+
+    /* each thought sits in the middle of the page */
+    .thought {
+      text-align: center;
+    }
+
+    .thought .date {
+      margin: 0 0 8px;
+    }
+
+    .thought .text {
+      margin: 0;
+    }
+
+    /* the line that links one thought to the next one */
+    .thought + .thought::before {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 40px;
+      margin: 24px auto;
+      background: var(--burgundy);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="site-title">
+      <!-- Clicking the title takes the reader back to the home page -->
+      <h1><a href="index.html">Rational Reflections</a></h1>
+      <p>by mayank</p>
+    </div>
+
+    <nav>
+      <a class="button" href="about.html">about</a>
+      <a class="button" href="connections.html">connections</a>
+    </nav>
+  </header>
+
+
+  <!-- ===== CHAIN OF THOUGHTS ===== -->
+  <main class="chain">
+
+    <h2>Connections</h2>
+    <p class="intro">
+      Short thoughts, in the order they came to me. Some of them later grow into essays and stories.
+    </p>
+
+    <!--
+      THOUGHT TEMPLATE
+      Copy everything from <div ...> to </div>, paste it just below this comment,
+      directly above the newest thought on the page (newest always on top),
+      then edit the date and the text. The line between thoughts is added automatically.
+
+      <div class="thought">
+        <p class="date">1 January 2026</p>
+        <p class="text">Write your thought here.</p>
+      </div>
+    -->
+
+
+    <!-- SAMPLE THOUGHTS: delete these four once you add your own -->
+
+    <div class="thought">
+      <p class="date">8 December 2026</p>
+      <p class="text">Sample thought: Silence is also an argument.</p>
+    </div>
+
+    <div class="thought">
+      <p class="date">2 December 2026</p>
+      <p class="text">Sample thought: A rule is only as wise as the exception it can survive.</p>
+    </div>
+
+    <div class="thought">
+      <p class="date">25 November 2026</p>
+      <p class="text">Sample thought: We rarely choose our questions. They arrive, and we choose how long to stay with them.</p>
+    </div>
+
+    <div class="thought">
+      <p class="date">14 November 2026</p>
+      <p class="text">Sample thought: Doubt is not the opposite of belief. It is how belief proves itself.</p>
+    </div>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <!-- Replace each # with your link. For Gmail you can use: mailto:youremail@gmail.com -->
+  <footer>
+    <a class="button" href="#">Instagram</a>
+    <a class="button" href="#">Twitter</a>
+    <a class="button" href="#">Gmail</a>
+  </footer>
+
+</body>
+</html>
